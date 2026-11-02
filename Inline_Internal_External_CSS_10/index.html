@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inline, Internal and External CSS</title>
+</head>
+
+<style>
+    /* Internal CSS */
+    div {
+        color: red;
+    }
+</style>
+
+<!-- External CSS  -->
+<link rel="stylesheet" href="style.css">
+
+
+<body>
+
+    <!-- Inline CSS -->
+    <h1 style="color: pink; background-color: green;">There are three ways to write CSS in HTML</h1>
+
+    <div>
+        <ol>
+            <li>Inline CSS (like i did in the h1 tag) -> Not considered a good practice</li>
+            <li>Internal CSS (like i did in div ) </li>
+            <li>External CSS (Linking external CSS spreadsheet) -> considered a good practice</li>
+        </ol>
+    </div>
+</body>
+</html>

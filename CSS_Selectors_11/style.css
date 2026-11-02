@@ -1,0 +1,48 @@
+body {
+    background-color: pink;
+}
+
+h1 {
+    /* ELEMENT SELECTOR  */
+    color: blueviolet;
+    background-color: yellow;
+}
+
+.blue {
+    /* Class selector */
+    color: blue;
+}
+
+#green {
+    /* ID selector */
+    color: green;
+}
+
+div > p {
+    /* Child selector */
+    background-color: white;
+    color: black;
+}
+
+/* div p { 
+    Descendant selector
+    background-color: aquamarine;
+    color: brown;
+} */
+
+* {
+    /* Universal selector */
+    padding: 0;
+    margin-trim: all;
+}
+
+
+/* Pseudo selectors */
+
+a:visited{
+    color: yellow;  
+}
+
+a:hover{
+    background-color: green;
+}

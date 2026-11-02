@@ -1,0 +1,37 @@
+body {
+    background-color: pink;
+}
+
+.box{
+    background-color: aqua;
+}
+
+.box1{
+    color: red;
+    margin: 30px;
+    padding: 5px;
+    border: 2px solid blue;
+    height: 80px;
+    box-sizing: border-box;
+}
+
+.box2{
+    color: blue;
+    margin: 30px;
+    padding: 5px;
+    border: 2px solid red;
+    height: 80px;
+    box-sizing: border-box;
+}
+
+.box3{
+    color: black;
+    margin: 30px;
+    padding: 5px;
+    border: 2px solid brown;
+    height: 80px;
+    box-sizing: border-box;
+}
+
+/* You can also see margin collapse in this webpage i made */
+/* If you don't remember what margin collapse is search on google */

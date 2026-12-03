@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.box1{
+    background-color: aquamarine;
+    border: 2px solid blue;
+    display: block;
+    box-sizing: border-box;
+    /*Here this box is a block element*/
+    /*We can make it a inline element by using the display property*/
+}
+
+.box2{
+    background-color: aquamarine;
+    border: 2px solid black;
+    /*display: inline-block;*/
+    display: inline;
+    margin: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.box3{
+    background-color: aquamarine;
+    border: 2px solid black;
+    /*display: inline-block;*/
+    display: inline;
+    margin: 20px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.flexbox{
+    background-color: blueviolet;
+    color: yellow;
+    display: inline-block;
+    margin: 20px;
+    padding: 50px;
+
+    border: 2px solid black;
+}
+
+/*Here both box 2 and box 3 are inline elements are inline elements now*/
+/*But there is also a catch margin and padding doesn't apply from top in inline elements*/
+/*To applt margin and padding from all directions you need to change the display property to display inline-block*/
+/*You can see this example by commenting in and out the comment in box2 and box3 class selectors*/

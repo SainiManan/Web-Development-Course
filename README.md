@@ -65,7 +65,7 @@ This repo documents my path from absolute beginner to full-stack developer. It c
 
 | # | Project | Stack | Status |
 | :-: | --- | --- | :-: |
-| 1 | Netflix Clone | HTML, CSS | ⬜ |
+| 1 | Netflix Clone | HTML, CSS | - |
 | 2 | Spotify Clone | HTML, CSS, JavaScript | ⬜ |
 | 3 | X (Twitter) Clone | Tailwind CSS | ⬜ |
 | 4 | Password Manager | React, Tailwind CSS, Express, MongoDB | ⬜ |
@@ -77,8 +77,8 @@ This repo documents my path from absolute beginner to full-stack developer. It c
 ## ✅ Progress Tracker
 
 - [x] HTML
-- [ ] CSS
-- [ ] Figma + Netflix Clone
+- [x] CSS
+- [-] Figma + Netflix Clone
 - [ ] JavaScript
 - [ ] Spotify Clone
 - [ ] Node.js & Express
